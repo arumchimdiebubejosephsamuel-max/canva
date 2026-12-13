@@ -1,0 +1,1063 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+.label1{
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: linear-gradient(to bottom, #7A2FFD,#5E31FA);
+    gap: 60px;
+}
+.DROP_DOWN_NEW{
+    display: flex;
+    gap: 60px;
+}
+header{
+    position: relative;
+    margin: 0;
+    background-image: linear-gradient(to bottom, #7A2FFD,#5E31FA,#553AF5,#1CA8BA ,#46BECF,#F1EBFF);
+}
+.label2{
+    margin-left: 40px;
+}
+.drop_down_1{
+    position: relative;
+    display: flex;
+}
+.content_1{
+    display: none;
+    position: absolute;
+    top: 50px;
+    background-color:#FFFFFF;
+    justify-content: space-between;
+    border:3px solid #FFFFFF;
+    border-radius:20px  ;
+    min-width: 0px;
+    max-width: 5000000px;
+    max-height: 50000px;
+    gap: 30px;
+    font-size: 14px;
+    font-stretch: 100%;
+    font-weight: 500;
+}
+.content_1 a{
+    display: flex;
+    padding: 10px 20px;
+    border: 1px solid white;
+    color:black;
+    text-decoration: none;
+    list-style:none ;
+}
+.content_1 a:hover{
+    border: 1px solid #A4A5A7;
+    background-color: #A4A5A7;
+    border-radius: 20px;
+}
+.drop_down_1:hover .content_1{
+    display: flex;
+}
+.content_1 div h2 span{
+    color:#A4A5A7;
+}
+.content_1 div a span{
+    list-style: none;
+}
+.Atag{
+    list-style: none;
+}
+.vl{
+    border-left: 0.01px solid #A4A5A7; 
+    height: 590px;
+}
+.label3{
+    display: flex;
+    gap: 40px;
+}
+.drop_down_2{
+    position: relative;
+    display: flex;
+}
+.content_2{
+    display: none;
+    top: 50px;
+    position: absolute;
+    background-color:#FFFFFF;
+    justify-content: space-between;
+    border:3px solid #FFFFFF;
+    border-radius:20px  ;
+    min-width: 0px;
+    max-width: 5000000px;
+    max-height: 50000px;
+    gap: 30px;
+    font-size: 14px;
+    font-stretch: 100%;
+    font-weight: 500;
+}
+.content_2 a{
+     display: flex;
+    padding: 10px 20px;
+    border: 1px solid white;
+    color:black;
+    text-decoration: none;
+    list-style:none ;
+}
+.content_2 a:hover{
+    border: 1px solid #A4A5A7;
+    background-color: #A4A5A7;
+    border-radius: 20px;
+}
+.drop_down_2:hover .content_2{
+    display: flex;
+}
+.content_2 div h2 span{
+    color:#A4A5A7;
+}
+.content_2 div a span{
+    list-style: none;
+}
+.drop_down_3{
+    position: relative;
+    display: flex;
+}
+.content_3{
+    display: none;
+    top: 50px;
+    position: absolute;
+    background-color:#FFFFFF;
+    justify-content: space-between;
+    border:3px solid #FFFFFF;
+    border-radius:20px  ;
+    min-width: 0px;
+    max-width: 5000000px;
+    max-height: 50000px;
+    gap: 30px;
+    font-size: 14px;
+    font-stretch: 100%;
+    font-weight: 500;
+}
+.content_3 a{
+     display: flex;
+    padding: 10px 20px;
+    border: 1px solid white;
+    color:black;
+    text-decoration: none;
+    list-style:none ;
+}
+.content_3 a:hover{
+    border: 1px solid #A4A5A7;
+    background-color: #A4A5A7;
+    border-radius: 20px;
+}
+.drop_down_3:hover .content_3{
+    display: flex;
+}
+.content_3 div h2 span{
+    color:#A4A5A7;
+}
+.content_3 div a span{
+    list-style: none;
+}
+.drop_down_4{
+    position: relative;
+    display: flex;
+}
+.content_4{
+    display: none;
+    transition: 5s;
+    top: 50px;
+    right: -130px;
+    position: absolute;
+    background-color:#FFFFFF;
+    justify-content: space-between;
+    border:3px solid #FFFFFF;
+    border-radius:20px  ;
+    min-width: 0px;
+    max-width: 5000px;
+    max-height: 50000px;
+    gap: 30px;
+    font-size: 14px;
+    font-stretch: 100%;
+    font-weight: 500;
+}
+.content_4 a{
+     display: flex;
+    padding: 10px 20px;
+    border: 1px solid white;
+    color:black;
+    text-decoration: none;
+    list-style:none ;
+}
+.content_4 a:hover{
+    border: 1px solid #A4A5A7;
+    background-color: #A4A5A7;
+    border-radius: 20px;
+}
+.drop_down_4:hover .content_4{
+    display: flex;
+}
+.content_4 div h2 span{
+    color:#A4A5A7;
+}
+.content_4 div a span{
+    list-style: none;
+}
+.drop_down_5{
+    position: relative;
+    display: flex;
+}
+.content_5{
+    display: none;
+    top: 50px;
+    right: 20px;
+    position: absolute;
+    background-color:#FFFFFF;
+    justify-content: space-between;
+    border:3px solid #FFFFFF;
+    border-radius:20px  ;
+    min-width: 0px;
+    max-width: 5000000px;
+    max-height: 50000px;
+    gap: 30px;
+    font-size: 14px;
+    font-stretch: 100%;
+    font-weight: 500;
+}
+.content_5 a{
+     display: flex;
+    padding: 10px 20px;
+    border: 1px solid white;
+    color:black;
+    text-decoration: none;
+    list-style:none ;
+}
+.content_5 a:hover{
+    border: 1px solid #A4A5A7;
+    background-color: #A4A5A7;
+    border-radius: 20px;
+}
+.drop_down_5:hover .content_5{
+    display: flex;
+}
+.content_5 div h2 span{
+    color:#A4A5A7;
+}
+.content_5 div a span{
+    list-style: none;
+}
+.drop_down_6{
+    position: relative;
+    display: flex;
+}
+.content_6{
+    display: none;
+    top: 50px;
+    position: absolute;
+    background-color:#FFFFFF;
+    justify-content: space-between;
+    border:3px solid #FFFFFF;
+    border-radius:20px  ;
+    min-width: 0px;
+    max-width: 5000000px;
+    max-height: 50000px;
+    gap: 30px;
+    font-size: 14px;
+    font-stretch: 100%;
+    font-weight: 500;
+}
+.content_6 a{
+     display: flex;
+    padding: 10px 20px;
+    border: 1px solid white;
+    color:black;
+    text-decoration: none;
+    list-style:none ;
+}
+.content_6 a:hover{
+    border: 1px solid #A4A5A7;
+    background-color: #A4A5A7;
+    border-radius: 20px;
+}
+.drop_down_6:hover .content_6{
+    display: flex;
+}
+.content_6 div h2 span{
+    color:#A4A5A7;
+}
+.content_6 div a span{
+    list-style: none;
+}
+.label11{
+    margin-right: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 12px;
+    color: white;
+    background-color:#8F2CFE ;
+    border: 1px solid #87818d;
+    border-radius: 10px;
+}
+.label11:hover{
+    background-color:#be81fe ;
+}
+.label12{
+    margin-right: 50px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 0px;
+    color: black;
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+.label12:hover{
+    background-color:rgb(255, 255, 255) ;
+}
+.vl_2{
+    border-left:0.01px solid  #A4A5A7; 
+    height: 600px;
+}
+.vl_3{
+    border-left: 0.01px solid #A4A5A7; 
+    height: 600px;
+}
+.label{
+    border: none;
+    color: white;
+    background-image: linear-gradient(to bottom, #7A2FFD,#5E31FA)
+}
+.label:hover{
+    border: 1px solid #c793ff;
+    border-radius: 20px;
+    background-color: #c793ff;
+}
+.content_4 div h3 span{
+    color:#A4A5A7;
+}
+.content_5 div h3 span{
+    color:#A4A5A7;
+}
+.label13{
+    text-align: center;
+    margin-top: 150px;
+}
+.label14{
+    line-height: 70.4px;
+    font-size: 64px;
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
+.label15{
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+    line-height: 25.2px;
+    color: white;
+}
+.button_2{
+    text-align: center;
+    font-weight: 500;
+    border: 2px solid white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    background-color: #f3f3f3;
+    padding: 5px 40px;
+    font-size: 18px;
+}
+.button_2:hover{
+    background-color: white;
+}
+.label16{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 56px;
+    line-height: 61.6px;
+    font-weight: 400;
+    letter-spacing: -0.56px;
+    text-align: center;
+}
+
+.a_row{
+    border: 2px solid rgb(220, 213, 213);
+    display: flex;
+    align-items: center;
+    box-shadow: 3px 3px 3px #ccccccc0;
+    max-width: 600px;
+    justify-content: space-around;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 30px;
+    padding:5px 28px;
+    gap: 30px;
+}
+.parent{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.button_3{
+    border: none;
+    background-color: white;
+}
+.button_3:hover{
+    width: 140px;
+    border: 1px solid #553BF7;
+    border-radius: 30px;
+    background-color: #553BF7;
+}
+.button_4{
+    border: none;
+    background-color: white;
+}
+.button_4:hover{
+    width: 90px;
+    border: 1px solid #553BF7;
+    border-radius: 30px;
+    background-color: #553BF7;
+}
+.TEXT{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+}
+.TEXT:hover{
+    color: white;
+}
+.carousel-control-prev.carousel-control-next{
+    height: fit-content;
+    top: 25%;
+}
+.span_1 span{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_1_1{
+    border-radius: 20px;
+    border: 1px solid #D119D4 ;
+    background-image: linear-gradient(to bottom, #D119D4,#E9BCFB);
+    margin-left: 20px;
+    width: 800px;
+}
+.Atag_16{
+    text-decoration: none;
+}
+.Atag_2{
+    text-decoration: none;
+    color: black;
+    border: 1px solid #EFEAFE ;
+    border-radius: 10px;
+    background-color: #EFEAFE;
+    font-size: 14px;
+    padding: 10px 10px 10px 10px;
+    font-weight: 600;
+    line-height: 22px;
+    margin-left: 40px;
+}
+.Atag_2:hover{
+    background-color: white;
+}
+.Atag_3{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    padding: 10px 10px 10px 10px;
+    font-weight: 600;
+    line-height: 22px;
+    margin-left: 40px;
+    text-align: center;
+}
+.CAROUSEL_1_2{
+    width: 400px;
+    border-radius: 20px;
+    border: 1px solid #FF4B59;
+    background-image: linear-gradient(to bottom, #FF4B59,#FF7447);
+}
+.span_2 span{
+    color: white;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_1_3{
+    margin-left: 20px;
+    width: 800px;
+    border-radius: 20px;
+    border: 1px solid #EE6109;
+    background-image: linear-gradient(to bottom, #EE6109,#DE7E20,#F2AB3C);
+}
+.span_3 span{
+    color: white;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_1_4{
+    width: 350px;
+    border-radius: 20px;
+    border: 1px solid #FFDAC4;
+    background-image: linear-gradient(to bottom, #FFDAC4);
+}
+.span_4 span{
+    color: black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_1_5{
+    margin-left:20px ;
+    width: 800px;
+    border-radius: 20px;
+    border: 1px solid #EB2139;
+    background-image: linear-gradient(to bottom, #EB2139,#F74A5E,#FF7F8D,#FFA5AF);
+}
+.span_5 span{
+    color: white;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_1_6{
+    width: 400px;
+    border-radius: 20px;
+    border: 1px solid #FFD6D8;
+    background-image: linear-gradient(to bottom, #FFD6D8);
+}
+.span_6 span{
+    color: black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_1_7{
+    margin-left: 20px;
+    width: 800px;
+    border-radius: 20px;
+    border: 1px solid #C51EFF;
+    background-image: linear-gradient(to bottom, #C51EFF,#DE30FF,#F266FF,#EE3CFF);
+}
+.span_7 span{
+    color:white;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_1_8{
+    width: 400px;
+    border-radius: 20px;
+    border: 1px solid #F9DEFB;
+    background-image: linear-gradient(to bottom,#F9DEFB);
+}
+.span_8 span{
+    color:black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.carouselExample{
+    width: 80%;
+    max-width: 1000px;
+    margin: 50px auto;
+}
+ .carouselExample img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+.CAROUSEL_2_1{
+    margin-left: 20px;
+    width: 400px;
+    border-radius: 20px;
+    border: 1px solid #FFD6D8;
+    background-image: linear-gradient(to bottom,#FFD6D8);
+}
+.span_9 span{
+    color:black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_2_2{
+    width: 800px;
+    border-radius: 20px;
+    border: 1px solid #0B89CC;
+    background-image: linear-gradient(to bottom,#0B89CC,#1997CA,#2DACCA,#40B6D0,#8BDBEA);
+}
+.span_10 span{
+padding-left: 40px;
+    color:white;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_2_3{
+    margin-left: 20px;
+    width: 400px;
+    border-radius: 20px;
+    border: 1px solid #FFDAC4;
+    background-image: linear-gradient(to bottom,#FFDAC4);
+}
+.span_11 span{
+padding-left: 40px;
+    color:black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_2_4{
+    width: 800px;
+    border-radius: 20px;
+    border: 1px solid #FFE9AC;
+    background-image: linear-gradient(to bottom,#FFE9AC);
+}
+.span_12 span{
+    padding-left: 40px;
+    color:black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_2_5{
+    margin-left: 20px;
+    width: 400px;
+    border-radius: 20px;
+    border: 1px solid #FFDAC4;
+    background-image: linear-gradient(to bottom,#FFDAC4);
+}
+.span_13 span{
+padding-left: 40px;
+    color:black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_2_6{
+    width: 800px;
+    border-radius: 20px;
+    border: 1px solid #FFB8BB;
+    background-image: linear-gradient(to bottom,#FFB8BB);
+}
+.span_14 span{
+padding-left: 40px;
+    color:black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_2_7{
+    margin-left: 20px;
+    width: 400px;
+    border-radius: 20px;
+    border: 1px solid #F9DEFB;
+    background-image: linear-gradient(to bottom,#F9DEFB);
+}
+.span_15 span{
+    padding-left: 40px;
+    color:black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.CAROUSEL_2_8{
+    width: 800px;
+    border-radius: 20px;
+    border: 1px solid #F9DEFB;
+    background-image: linear-gradient(to bottom,#F9DEFB);
+}
+.span_16 span{
+    padding-left: 40px;
+    color:black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 500px 500px;
+    gap: 20px;
+    max-width: 1200px;
+}
+#wider{
+    grid-column: span 2;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    filter: invert(1) ;
+}
+.carousel-control-prev
+.carousel-control-next{
+    width:50px ;
+    padding: 7px;
+    font-weight: 400;
+    font-size: 13.3333px;
+    height:50px ;
+    border:  #7151E4 2px solid ;
+    border-radius : 999px;
+    transform: translateY(300px);
+}
+.CARD_1_1{
+    margin-left: 30px;
+    width: 600px;
+    border:1px solid ,#912CFE,#6830FB,#3D60DE,#1B96BD,#76D8E7,#ACEAF8;
+    border-radius:20px;
+    background-image: linear-gradient(to bottom,#912CFE,#6830FB,#3D60DE,#1B96BD,#76D8E7,#ACEAF8);
+}
+.ATAG{
+    text-decoration: none;
+}
+.spancard_2_1{
+    padding-top: 50px;
+    padding-left: 40px;
+    color: white;
+    font-family: Times New RomanTimesNewRomanPSMTTimes New Roman BoldTimesNewRomanPS-BoldMTTimes New Roman Italic;
+    font-size: 50px;
+    font-weight: 400;
+}
+.span_17{
+    padding-left: 40px;
+    color:white;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+.A_tag{
+    margin-left: 40px;
+    color: black;
+    text-decoration: none;
+    background-color:#EFEAFE ;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 10px 10px 10px 10px;
+}
+.A_tag{
+    background-color: white;
+}
+.CARD_1_2{
+    height:900px ;
+    width: 600px;
+    border:1px solid#FEBF99,#FEB488,#FEA775,#FE9659,#F99256,#F17E3C;
+    border-radius:20px;
+    background-image: linear-gradient(to bottom,#FEBF99,#FEB488,#FEA775,#FE9659,#F99256,#F17E3C);
+}
+.spancard_2_2{
+    padding-top: 50px;
+    padding-left: 40px;
+    color: black;
+    font-family: Times New RomanTimesNewRomanPSMTTimes New Roman BoldTimesNewRomanPS-BoldMTTimes New Roman Italic;
+    font-size: 50px;
+    font-weight: 400;
+}
+.span_18{
+    padding-left: 40px;
+    color:black;
+    font-family : 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+.flex_1{
+    gap: 20px;
+    display: flex;
+}
+.SPAN{
+    text-align: center;
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont "Segoe UI" Helvetica Arial sans-serif;
+font-size: 56px;
+font-weight: 400;
+}
+.BUTTON_1{
+    background-color: #954EFF;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont
+"Segoe UI"
+Helvetica
+Arial
+sans-serif;
+text-decoration: none;
+color: white;
+border: 1px solid #954EFF;
+border-radius: 10px;
+padding: 10px 10px 10px 10px;
+}
+.BUTTON_2{
+    margin-left: 20px;
+     background-color: white;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont
+"Segoe UI"
+Helvetica
+Arial
+sans-serif;
+text-decoration: none;
+color: black;
+border: 1px solid #caccce;
+border-radius: 10px;
+padding: 10px 10px 10px 10px;
+}
+.BUTTON_2:hover{
+    background-color: #dbdada;
+}
+.h2-TAG{
+    font-size: 80px;
+    font-weight: 400;
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont
+"Segoe UI"
+Helvetica
+Arial
+sans-serif;
+letter-spacing: -0.56px;
+}
+.h2-TAGS{
+    text-align: center;
+    font-size: 80px;
+    font-weight: 400;
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont
+"Segoe UI"
+Helvetica
+Arial
+sans-serif;
+letter-spacing: -0.56px;
+}
+.CAROUSEL_3_1{
+    border-radius: 20px;
+    border: 1px solid #372CBC ;
+    background-image: linear-gradient(to bottom,#372CBC,#4345E4,#898FFC);
+    margin-left: 20px;
+    width: 800px;
+}
+.CAROUSEL_3_2{
+    width: 400px;
+    border-radius: 20px;
+    border: 1px solid #372CBC;
+    background-image: linear-gradient(to bottom,#372CBC,#4345E4,#898FFC);
+}
+.CAROUSEL_3_3{
+    margin-left: 20px;
+    width: 400px;
+    color: white;
+    border-radius: 20px;
+    border: 1px solid #008636,#1F9828,#46AE17,#69C208;
+    background-image: linear-gradient(to bottom,#008636,#1F9828,#46AE17,#69C208);
+}
+.CAROUSEL_3_4{
+    width: 800px;
+    border-radius: 20px;
+    border: 1px solid ,#FF3A4B,#FF3E45,#FF522A,#FF5B1C,#FF6D23,#FF884C,#FFB189,#FFB995,#FFCAAF;
+    background-image: linear-gradient(to bottom,#FF3A4B,#FF3E45,#FF522A,#FF5B1C,#FF6D23,#FF884C,#FFB189,#FFB995,#FFCAAF);
+}
+.H2_h2{
+    padding-top: 250px;
+    line-height: 80px;
+    font-stretch: 100%;
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont
+"Segoe UI"
+Helvetica
+Arial
+sans-serif;
+font-size: 64px;
+font-weight: 400;
+color: white;
+letter-spacing: -0.64px;
+text-align: center;
+}
+.bottom{
+    background-image: linear-gradient(to right,#01C1CD,#2785E0,#494EF1,#6430F5,#6F2DEF,#782BEB,#7D2AE8);
+    height: 600px;
+}
+.CLASS{
+    color: black;
+}
+.CLASS:hover{
+    background-color: white;
+    border:1px solid white 
+}
+.H2-SPAN{
+    font-size: 16px;
+    font-weight: 700;
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont
+"Segoe UI"
+Helvetica
+Arial
+sans-serif;
+line-height: 22.4px;
+}
+.h2-class{
+    margin-left:10px ;
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont
+"Segoe UI"
+Helvetica
+Arial
+sans-serif;
+font-size: 24px;
+line-height: 32px;
+font-weight: 900;
+}
+.canva_image{
+    margin-left: 40px;
+}
+.class_BUTTON{
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont
+"Segoe UI"
+Helvetica
+Arial
+sans-serif;
+font-size: 14px;
+font-weight: 600;
+padding: 10px 10px 10px 10px;
+color: black;
+margin-left: 10px;
+text-decoration: none;
+border: 1px solid #d3d2d4;
+background-color: white;
+border-radius: 10px;
+}
+.class_BUTTON:hover{
+    background-color: #EFEAFE;
+}
+.general_ul{
+    padding-left: 100px;
+    list-style: none;
+    gap: 150px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.everything{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+
+}
+.LAST_LIST{
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Times New Roman
+TimesNewRomanPSMT
+Times New Roman Bold
+TimesNewRomanPS-BoldMT
+Times New Roman Italic;
+    list-style: none;
+    text-decoration: none;
+    color: #45464A;
+}
+.LAST_LIST:hover{
+     border:1px solid #EFEAFE ;
+     padding: 4px 12px 4px 0px;
+     background-color:#c9c8cb ;
+    border-radius: 10px;
+}
+.LAST_LIST_2{
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Times New Roman
+TimesNewRomanPSMT
+Times New Roman Bold
+TimesNewRomanPS-BoldMT
+Times New Roman Italic;
+    list-style: none;
+    text-decoration: none;
+    color: #45464A;
+}
+.product_div{
+    color: #9C9DA0;
+}
+.last_div button{
+    background-color: white;
+    gap: 20px;
+    display: flex;
+    border: none;
+    font-family: "Canva Sans"
+"IBM Plex Sans Arabic"
+"Noto Sans Variable"
+"Noto Sans"
+-apple-system
+BlinkMacSystemFont
+"Segoe UI"
+Helvetica
+Arial
+sans-serif;
+font-size:17px;
+padding-left: 50px;
+font-weight: 600;
+}
+.FLEX{
+    display: flex;
+}
+.div_atag a{
+    gap: 280px;
+    padding-left: 30px;
+}
+.QAZWSXEDC{
+    padding-left: 250px;
+    display: flex;
+    gap: 20px;
+}
+.LAST{
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Times New Roman
+TimesNewRomanPSMT
+Times New Roman Bold
+TimesNewRomanPS-BoldMT
+Times New Roman Italic;
+    list-style: none;
+    text-decoration: none;
+    color: #45464A;
+}
+.LAST:hover{
+     border:1px solid #EFEAFE ;
+     padding:5px 5px 5px 5px ;
+     background-color:#c9c8cb ;
+    border-radius: 20px;
+}
