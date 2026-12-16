@@ -1061,3 +1061,31 @@ Times New Roman Italic;
      background-color:#c9c8cb ;
     border-radius: 20px;
 }
+@media (min-width:0px) and (max-width:500px) {
+    header nav {
+        display: none;
+    }
+
+    nav div a {
+        display: none;
+    }
+
+
+    .carousel-inner{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    footer.FLEX{
+        display: flex;
+    }
+    .div_atag{
+        display: flex;
+    }
+    .grid{
+    display: grid;
+    grid-template-columns: 1fr ;
+    grid-template-rows: 500px 500px;
+    gap: 20px;
+    max-width: 1200px;
+    }
+
+}
